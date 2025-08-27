@@ -79,7 +79,4 @@ Field: prompt (opsional)
 ---
 
 **Credit:**
-Proyek ini dibuat oleh Teguh Surya Zulfikar
-Email: suryazulfikar22@gmail.com
-
----
+Proyek ini dibuat oleh Teguh Surya Zulfikar | Email: suryazulfikar22@gmail.com
